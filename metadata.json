@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS — AI Intelligence Interface",
+  "description": "Futuristic OS-grade neural intelligence interface featuring Knowledge Core, live document decomposition & knowledge graphs, computer vision scanner, adaptive examination engine, interactive physical simulations, and cognitive profiling.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
